@@ -1,0 +1,12 @@
+{
+  "strength": 8,
+  "technique": "BR",
+  "metric": "BAC",
+  "branch_type": "CC",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 104,
+  "loc": 2744,
+  "branch_name": "BR_Boolean-Accuracy-Check_CC_2.6"
+}
