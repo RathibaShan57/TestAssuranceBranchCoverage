@@ -1,0 +1,12 @@
+{
+  "strength": 13,
+  "technique": "BR",
+  "metric": "BAC",
+  "branch_type": "Bug",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 124,
+  "loc": 2791,
+  "branch_name": "BR_Boolean-Accuracy-Check_Bug_2.6"
+}
