@@ -1,0 +1,12 @@
+{
+  "strength": 9,
+  "technique": "BR",
+  "metric": "BAC",
+  "branch_type": "TCC",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 108,
+  "loc": 2722,
+  "branch_name": "BR_Boolean-Accuracy-Check_TCC_2.6"
+}
