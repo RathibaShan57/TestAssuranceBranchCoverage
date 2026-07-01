@@ -1,0 +1,12 @@
+{
+  "strength": 8,
+  "technique": "BR",
+  "metric": "IBV",
+  "branch_type": "Bug",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 108,
+  "loc": 2503,
+  "branch_name": "BR_Iteration-Boundary-Verification_Bug_2.6"
+}
